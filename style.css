@@ -1,0 +1,25 @@
+:root { --bg:#fbfaf7; --fg:#222; --mute:#777; --line:#d8d4cc; --acc:#2b5d8a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1b1b1d; --fg:#e4e2dd; --mute:#9a9892; --line:#3a3a3e; --acc:#8fb8de; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:19px/1.65 Georgia, "Times New Roman", serif; }
+header { max-width:40em; margin:0 auto; padding:14px 18px 0; display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+h1 { font-size:1rem; font-weight:normal; color:var(--mute); margin:0 0 12px; }
+nav { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px; }
+main { max-width:40em; margin:0 auto; padding:18px 18px 60px; }
+button { font:inherit; font-size:.85rem; color:var(--fg); background:none; border:1px solid var(--line); border-radius:4px; padding:5px 12px; cursor:pointer; }
+button:hover, button:focus-visible { border-color:var(--acc); color:var(--acc); outline:none; }
+#text p { margin:0 0 1em; }
+#choices button { display:block; width:100%; text-align:left; font-size:1rem; margin:8px 0; padding:10px 14px; }
+#end { margin-top:1.5em; text-align:center; color:var(--mute); }
+#modal { position:fixed; inset:0; background:rgba(0,0,0,.5); display:flex; align-items:flex-start; justify-content:center; overflow:auto; padding:20px 12px; }
+#modal[hidden], #end[hidden], #toast[hidden] { display:none; }
+#box { background:var(--bg); border:1px solid var(--line); border-radius:6px; width:100%; max-width:34em; padding:18px; }
+#box h2 { margin:0 0 12px; font-size:1.2rem; font-weight:normal; }
+.row { display:block; width:100%; text-align:left; margin:6px 0; padding:8px 12px; font-size:.95rem; }
+.row small { display:block; color:var(--mute); }
+.row.empty { color:var(--mute); }
+.gal { border-top:1px solid var(--line); padding:8px 0; font-size:.95rem; }
+.gal.locked { color:var(--mute); }
+.gal b { font-weight:normal; color:var(--acc); }
+#m-body .acts { margin-top:12px; display:flex; flex-wrap:wrap; gap:6px; }
+#toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:var(--fg); color:var(--bg); padding:8px 16px; border-radius:4px; font-size:.9rem; max-width:90%; }
