@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>История</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 id="title"></h1>
+  <nav>
+    <button id="b-save"></button>
+    <button id="b-load"></button>
+    <button id="b-gal"></button>
+    <button id="b-new"></button>
+    <button id="b-lang" hidden></button>
+  </nav>
+</header>
+<main>
+  <div id="text"></div>
+  <div id="choices"></div>
+  <div id="end" hidden></div>
+</main>
+<div id="modal" hidden><div id="box"><h2 id="m-title"></h2><div id="m-body"></div><button id="m-close"></button></div></div>
+<div id="toast" hidden></div>
+<script src="ink.js"></script>
+<script src="config.js" charset="utf-8"></script>
+<script src="game.js" charset="utf-8"></script>
+</body>
+</html>
